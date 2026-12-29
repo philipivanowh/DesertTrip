@@ -70,6 +70,8 @@ def build():
             text = text.replace("{{" + key + "}}", values[key])
         text = re.sub(r'(data-fr(?:-\w+)?=")([^"]*)"', french, text)
         text = re.sub(r"\*\*(.+?)\*\*", r"<mark>\1</mark>", text)
+        # Netlify rewrites link tags with single quotes, so a plain ' inside one would cut the French label short
+        text = re.sub(r"<a [^>]*>", lambda m: m[0].replace("'", "’"), text)
         assert "{{" not in text, f"{page}: unknown placeholder"
         (OUT / f"{page}.html").write_text(text, encoding="utf8", newline="\n")
         used |= set(re.findall(r"img/[\w-]+\.\w+", text))
