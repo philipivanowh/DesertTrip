@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-fr="{{title_fr}}">{{title}}</title>
+<meta name="description" content="{{desc}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:image" content="{{url}}/img/share.jpg">
+<meta property="og:url" content="{{url}}/{{path}}">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{url}}/{{path}}">
+<meta name="theme-color" content="#0d4450">
+<link rel="icon" href="img/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=El+Messiri:wght@500;700&family=Noto+Sans+Tifinagh&family=Rakkas&family=Reem+Kufi&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="p-{{page}}">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <clipPath id="horseshoe" clipPathUnits="objectBoundingBox"><path transform="scale(.01 .0066667)" d="M8 150V72C3 66 0 58 0 49 0 24 21 7 50 0 79 7 100 24 100 49 100 58 97 66 92 72V150Z"/></clipPath>
+  <clipPath id="lobed" clipPathUnits="objectBoundingBox"><path transform="scale(.01 .0066667)" d="M7 150V54A8.36 8.36 0 0 1 9.59 39.29A8.36 8.36 0 0 1 17.06 26.36A8.36 8.36 0 0 1 28.5 16.76A8.36 8.36 0 0 1 42.53 11.65A8.36 8.36 0 0 1 57.47 11.65A8.36 8.36 0 0 1 71.5 16.76A8.36 8.36 0 0 1 82.94 26.36A8.36 8.36 0 0 1 90.41 39.29A8.36 8.36 0 0 1 93 54V150Z"/></clipPath>
+</defs></svg>
+<a class="skip" href="#main" data-fr="Aller au contenu">Skip to content</a>
+
+<header class="top" id="top">
+  <a class="mark" href="index.html">Abrid n Tilili</a>
+  <nav id="nav" aria-label="Main" data-fr-label="Navigation principale">
+{{nav}}
+    <a class="phone" href="booking.html" data-fr="Réserver">Book</a>
+  </nav>
+  <button class="lang" id="lang" type="button">Français</button>
+  <a class="btn small" href="booking.html" data-fr="Réserver">Book</a>
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+
+<main id="main">
+{{main}}
+</main>
+
+{{ending}}
+<footer>
+  <div class="foot">
+    <div>
+      <p class="foot-name">Abrid n Tilili</p>
+      <p class="scripts" aria-hidden="true"><span class="tifinagh" lang="zgh">ⴰⴱⵔⵉⴷ ⵏ ⵜⵉⵍⵉⵍⵉ</span> <span lang="ar" dir="rtl">أبريد ن تيليلي</span></p>
+      <p data-fr="Tagounite, Maroc">Tagounite, Morocco</p>
+    </div>
+    <nav aria-label="Footer" data-fr-label="Pied de page">
+{{nav}}
+      <a href="booking.html" data-fr="Réserver">Book</a>
+    </nav>
+    <div class="reach">
+      <a href="https://wa.me/{{whatsapp}}">WhatsApp {{phone}}</a>
+      <a href="mailto:{{email}}">{{email}}</a>
+      <a href="{{instagram}}">Instagram</a>
+      <a href="{{facebook}}">Facebook</a>
+      <button type="button" data-motion>Pause the moving background</button>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

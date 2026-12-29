@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abridntilili.com/sitemap.xml

@@ -1,0 +1,40 @@
+title: Contact | Abrid n Tilili
+title_fr: Contact | Abrid n Tilili
+desc: Write to Abrid n Tilili on WhatsApp or by email. We answer every message within 48 hours.
+---
+<header class="page-head">
+  <img src="img/riders.webp" width="1600" height="1068" alt="" fetchpriority="high" style="object-position:50% 45%"><canvas class="wind" aria-hidden="true"></canvas>
+  <div><h1 data-fr="Écrivez-nous">Write to us</h1>
+  <p class="lead" data-fr="Une question sur le voyage, le transport ou la préparation ? Nous vous répondons.">A question about the journey, transport or getting ready? We are happy to answer.</p></div>
+</header>
+<section class="place">
+  <div class="place-text">
+    <h2 data-fr="Nous répondons sous 48 heures">We answer within 48 hours</h2>
+    <p class="big" data-fr="WhatsApp est le plus simple. Vous pouvez écrire **en français, en anglais ou en arabe**.">WhatsApp is easiest. You can write **in French, English or Arabic**.</p>
+    <ul class="ways">
+      <li><span>WhatsApp</span> <a href="https://wa.me/{{whatsapp}}">{{phone}}</a></li>
+      <li><span data-fr="E-mail">Email</span> <a href="mailto:{{email}}">{{email}}</a></li>
+      <li><span data-fr="Réseaux">Social</span> <a href="{{instagram}}">Instagram</a> <a href="{{facebook}}">Facebook</a></li>
+    </ul>
+  </div>
+  <form data-form="contact" data-whatsapp="{{whatsapp}}" data-email="{{email}}">
+    <label for="f-name" data-fr="Votre nom">Your name</label>
+    <input id="f-name" name="name" autocomplete="name" required>
+    <label for="f-topic" data-fr="Votre sujet">What is it about?</label>
+    <select id="f-topic" name="topic">
+      <option data-fr="Question générale">General question</option>
+      <option data-fr="Réservation">Booking</option>
+      <option data-fr="Vol et transport">Flights and transport</option>
+      <option data-fr="Groupe ou date sur mesure">Private group or special date</option>
+      <option data-fr="Autre">Something else</option>
+    </select>
+    <label for="f-msg" data-fr="Votre message">Your message</label>
+    <textarea id="f-msg" name="msg" rows="6" required></textarea>
+    <div class="actions">
+      <button class="btn" type="submit" value="whatsapp" data-fr="Écrire sur WhatsApp">Write on WhatsApp</button>
+      <button class="btn line" type="submit" value="email" data-fr="Écrire par e-mail">Write by email</button>
+    </div>
+    <p class="note" data-fr="Votre message s'ouvre dans WhatsApp ou votre messagerie. Rien n'est envoyé avant que vous ne l'envoyiez.">Your message opens in WhatsApp or your email app. Nothing is sent until you send it.</p>
+  </form>
+</section>
+<div class="weave" aria-hidden="true"></div>
