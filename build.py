@@ -11,8 +11,8 @@ from pathlib import Path
 
 CONTACT = {
     "whatsapp": "212679916910",
-    "phone": "+212 679 991 910",
-    "email": "bouzgareneh@gmail.com ",
+    "phone": "+212 679 916 910",
+    "email": "bouzgareneh@gmail.com",
     "instagram": "https://www.instagram.com/Sahraoui.Project",
     "facebook": "https://www.facebook.com/Sahraoui.Project",
 }
