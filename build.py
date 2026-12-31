@@ -16,7 +16,7 @@ CONTACT = {
     "instagram": "https://www.instagram.com/Sahraoui.Project",
     "facebook": "https://www.facebook.com/Sahraoui.Project",
 }
-URL = "https://abridntilili.com"
+URL = "https://philipivanowh.github.io/DesertTrip"
 TABS = [
     ("index", "Home", "Accueil"),
     ("experience", "The experience", "L'expérience"),
