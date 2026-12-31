@@ -10,9 +10,9 @@ import html, re, shutil
 from pathlib import Path
 
 CONTACT = {
-    "whatsapp": "212669502141",
-    "phone": "+212 669 502 141",
-    "email": "Sahraoui.project@gmail.com",
+    "whatsapp": "212679916910",
+    "phone": "+212 679 991 910",
+    "email": "bouzgareneh@gmail.com ",
     "instagram": "https://www.instagram.com/Sahraoui.Project",
     "facebook": "https://www.facebook.com/Sahraoui.Project",
 }
